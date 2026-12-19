@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emerson, design para restaurantes</title>
+<meta name="claude:search" content="Site pessoal de um designer de conteúdo que cria carrosséis de Instagram para restaurantes e delivery. A página traz apresentação com foto, serviços, um carrossel de exemplo que se navega de lado, o passo a passo do trabalho e contato. Visual escuro com detalhes em roxo neon e letras condensadas. Parecido com um portfólio ou landing page de freelancer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* layout: hero com retrato em corte diagonal, lista de serviços com filetes, carrossel de exemplo em scroll-snap, 3 passos, contato */
+:root{
+  --bg:#07050e; --surface:#100c1d; --line:#271c44; --text:#f3effb; --muted:#a99dc6;
+  --accent:#9a63ff; --accent-ink:#5b21d6;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --body:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;margin:0;text-wrap:balance;line-height:.95;letter-spacing:.01em}
+p{margin:0}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.mark{display:grid;place-items:center;width:34px;height:34px;background:var(--accent);color:#12072b;font:800 1.5rem/1 var(--display);clip-path:polygon(18% 0,100% 0,82% 100%,0 100%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:background .2s,border-color .2s}
+.btn.primary{background:var(--accent-ink);color:#fff}
+.btn.primary:hover{background:#6d33ea}
+.btn.ghost{border-color:var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+.top .btn{min-height:40px;padding:0 16px;font-size:.9rem}
+</style>
+<div class="wrap">
+  <a class="brand" href="#inicio" aria-label="Emerson, início"><span class="mark" aria-hidden="true">E</span><span>Emerson</span></a>
+  <a class="btn primary" id="top-cta" href="#contato">Pedir amostra</a>
+</div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+<style>
+.hero{position:relative;overflow:hidden;padding-block:clamp(32px,6vw,72px)}
+.hero::before{content:"";position:absolute;inset:-20% -10%;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(154,99,255,.08) 120px 124px,transparent 124px 260px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:36px;align-items:center}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.1fr .9fr;gap:56px}}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(3rem,11vw,6.2rem);margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lead{max-width:46ch;color:var(--muted);font-size:1.0625rem;margin-top:22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.copy>*{animation:rise .7s ease both}
+.copy>*:nth-child(2){animation-delay:.08s}
+.copy>*:nth-child(3){animation-delay:.16s}
+.copy>*:nth-child(4){animation-delay:.24s}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+.portrait{margin:0;justify-self:center;width:min(100%,440px);filter:drop-shadow(0 0 30px rgba(154,99,255,.45))}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)}
+.portrait figcaption{margin-top:14px;color:var(--muted);font-size:.875rem;text-align:center;filter:none}
+</style>
+<div class="wrap">
+  <div class="copy">
+    <p class="eyebrow">Design de conteúdo para restaurantes</p>
+    <h1>Carrosséis que <em>dão fome</em> e chamam pro pedido</h1>
+    <p class="lead">Sou o Emerson e crio carrosséis de Instagram para restaurantes: cardápio, promoção e delivery, com a cara do seu negócio.</p>
+    <div class="cta-row">
+      <a class="btn primary" id="hero-cta" href="#contato">Pedir uma amostra</a>
+      <a class="btn ghost" href="#portfolio">Ver exemplo</a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <img src="foto.jpg" width="1000" height="1000" alt="Retrato de Emerson, de camiseta preta, sobre fundo escuro com faixas de luz roxa">
+    <figcaption>Emerson, designer de conteúdo</figcaption>
+  </figure>
+</div>
+</section>
+
+<section class="sec" id="servicos">
+<style>
+.sec{padding-block:clamp(48px,8vw,96px);border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(2.2rem,6vw,3.6rem)}
+.sec-head{display:grid;gap:12px;max-width:60ch;margin-bottom:32px}
+.sec-head p{color:var(--muted)}
+.svc{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc li{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(min-width:760px){.svc li{grid-template-columns:1fr 1.2fr;gap:40px;align-items:baseline}}
+.svc h3{font-size:1.8rem}
+.svc p{color:var(--muted);max-width:52ch}
+</style>
+<div class="wrap">
+  <div class="sec-head">
+    <h2>O que eu faço</h2>
+    <p>Foco no Instagram, com um objetivo claro em cada carrossel.</p>
+  </div>
+  <ul class="svc">
+    <li><h3>Carrosséis de delivery e promoção</h3><p>Slides que apresentam a oferta, criam urgência e terminam com um chamado direto pro pedido.</p></li>
+    <li><h3>Cardápio e novidades</h3><p>Pratos novos e combos apresentados slide a slide, com as fotos reais do seu negócio.</p></li>
+    <li><h3>Padrão visual do feed</h3><p>Cores, fontes e estilo definidos uma vez, para todo post parecer da mesma casa.</p></li>
+  </ul>
+</div>
+</section>
+
+<section class="sec" id="portfolio">
+<style>
+#portfolio{background:radial-gradient(60% 55% at 82% 45%,rgba(154,99,255,.2),transparent 72%)}
+.pf{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.pf{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px}}
+.pf-copy{display:grid;gap:18px;justify-items:start}
+.pf-copy h2{font-size:clamp(2.4rem,6vw,3.8rem)}
+.pf-lead{color:var(--muted);max-width:40ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+.chip b{color:var(--text);font-weight:600}
+.pf-ctrl{display:flex;align-items:center;gap:14px;margin-top:4px}
+.arrows{display:flex;gap:8px}
+.arrow{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:1.2rem;cursor:pointer;transition:border-color .2s,background .2s}
+.arrow:hover{border-color:var(--accent);background:#1a1230}
+.dots{display:flex;align-items:center}
+.dot{position:relative;width:22px;height:30px;padding:0;border:0;background:transparent;cursor:pointer;transition:width .25s}
+.dot::before{content:"";position:absolute;left:7px;right:7px;top:11px;height:8px;border-radius:99px;background:var(--line);transition:background .25s}
+.dot[aria-current="true"]{width:38px}
+.dot[aria-current="true"]::before{background:var(--accent)}
+.pf-note{color:var(--muted);font-size:.85rem;max-width:44ch}
+.deck{position:relative;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4px 22px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.card{margin:0;flex:0 0 min(76vw,300px);min-width:0;scroll-snap-align:start}
+.card img{display:block;width:100%;height:auto;aspect-ratio:792/990;border-radius:18px;box-shadow:0 0 0 1px rgba(154,99,255,.28),0 28px 60px -24px rgba(0,0,0,.9);transition:transform .3s,box-shadow .3s}
+.card:hover img{transform:translateY(-6px);box-shadow:0 0 0 1px rgba(154,99,255,.7),0 30px 70px -22px rgba(154,99,255,.55)}
+.card figcaption{margin-top:14px;display:flex;align-items:baseline;gap:10px;font-size:.9rem;color:var(--muted)}
+.card figcaption b{font:800 1.3rem/1 var(--display);color:var(--accent);letter-spacing:.02em}
+</style>
+<div class="wrap pf">
+  <div class="pf-copy">
+    <p class="eyebrow">Exemplo de trabalho</p>
+    <h2>Do gancho ao pedido em 5 slides</h2>
+    <p class="pf-lead">Carrossel feito para um restaurante, com foto, título forte e uma chamada clara no final. Deslize para ver.</p>
+    <div class="chips">
+      <span class="chip"><b>Objetivo</b> delivery</span>
+      <span class="chip"><b>Formato</b> carrossel 4:5</span>
+      <span class="chip"><b>Slides</b> 5</span>
+    </div>
+    <div class="pf-ctrl">
+      <div class="arrows">
+        <button class="arrow" id="prev" type="button" aria-label="Slide anterior">&larr;</button>
+        <button class="arrow" id="next" type="button" aria-label="Próximo slide">&rarr;</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+    <p class="pf-note">Projeto de exemplo para uma churrascaria fictícia, a Estância. As imagens são ilustrativas. Nos trabalhos reais, uso as fotos e as cores do cliente.</p>
+  </div>
+  <div class="deck" id="deck" tabindex="0" aria-label="Carrossel de exemplo, use as setas do teclado">
+    <figure class="card">
+      <img src="slide1.jpg" width="792" height="990" alt="Slide 1 de 5: espeto de carne na brasa com o título Fome de churrasco sem sair de casa?">
+      <figcaption><b>1</b> Gancho</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="slide2.jpg" width="792" height="990" alt="Slide 2 de 5: picanha no espeto com o título A brasa da Estância chega até você" loading="lazy">
+      <figcaption><b>2</b> Desenvolvimento</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="slide3.jpg" width="792" height="990" alt="Slide 3 de 5: picanha fatiada no ponto com o título Carne no ponto, do jeito que você gosta" loading="lazy">
+      <figcaption><b>3</b> Valor</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="slide4.jpg" width="792" height="990" alt="Slide 4 de 5: mesa com amigos e churrasco com o título Churrasco sem acender a churrasqueira" loading="lazy">
+      <figcaption><b>4</b> Prova</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="slide5.jpg" width="792" height="990" alt="Slide 5 de 5: marmita de delivery com carne grelhada e o título Pede agora o seu delivery!" loading="lazy">
+      <figcaption><b>5</b> Chamada para ação</figcaption>
+    </figure>
+  </div>
+</div>
+</section>
+
+<section class="sec" id="como-funciona">
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:28px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr);gap:32px}}
+.steps li{padding-top:18px;border-top:2px solid var(--accent)}
+.num{display:block;font:800 4.2rem/1 var(--display);color:transparent;-webkit-text-stroke:1px var(--accent)}
+.steps h3{font-size:1.7rem;margin-top:10px}
+.steps p{color:var(--muted);margin-top:10px;max-width:38ch}
+</style>
+<div class="wrap">
+  <div class="sec-head"><h2>Como funciona</h2></div>
+  <ol class="steps">
+    <li><span class="num" aria-hidden="true">1</span><h3>Conversa rápida</h3><p>Você me conta o objetivo: delivery, promoção ou cardápio. Eu leio o Instagram do seu negócio e pego cores, tom e estilo.</p></li>
+    <li><span class="num" aria-hidden="true">2</span><h3>Amostra</h3><p>Você vê um carrossel pronto, com o jeito da sua casa, antes de fechar qualquer coisa.</p></li>
+    <li><span class="num" aria-hidden="true">3</span><h3>Ajustes e entrega</h3><p>Ajusto textos e fotos e entrego as imagens prontas para postar.</p></li>
+  </ol>
+</div>
+</section>
+
+<section class="sec" id="sobre">
+<style>
+.about{display:grid;gap:28px}
+@media(min-width:820px){.about{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.about p{color:var(--muted);max-width:54ch;font-size:1.0625rem}
+.facts{margin:0;display:grid;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;font-weight:600;text-align:right}
+</style>
+<div class="wrap about">
+  <div>
+    <h2>Sobre</h2>
+    <p style="margin-top:20px">Trabalho com design de conteúdo para negócios locais, principalmente restaurantes e delivery. Cada carrossel nasce de um objetivo e de uma leitura do perfil do negócio, para o resultado parecer feito pela própria casa.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Foco</dt><dd>Restaurantes e delivery</dd></div>
+    <div><dt>Canal</dt><dd>Instagram</dd></div>
+    <div><dt>Formato</dt><dd>Carrosséis</dd></div>
+  </dl>
+</div>
+</section>
+
+<section class="sec contact" id="contato">
+<style>
+.contact{position:relative;overflow:hidden;background:var(--surface)}
+.contact::before{content:"";position:absolute;inset:-30% -10%;background:repeating-linear-gradient(115deg,transparent 0 140px,rgba(154,99,255,.09) 140px 144px,transparent 144px 300px);pointer-events:none}
+.contact .wrap{position:relative;display:grid;gap:18px;justify-items:start}
+.contact h2{font-size:clamp(2.4rem,7vw,4.4rem);max-width:16ch}
+.contact p{color:var(--muted);max-width:48ch}
+#contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+</style>
+<div class="wrap">
+  <h2>Quer uma amostra para o seu restaurante?</h2>
+  <p>Me chama no direct do Instagram e conta qual é o perfil do seu negócio. Eu preparo um carrossel para você ver antes de decidir.</p>
+  <div id="contact-actions"></div>
+  <p id="contact-note" hidden>Meu contato aparece aqui em breve.</p>
+  <p id="contact-number" hidden></p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<style>
+footer{padding-block:28px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}
+</style>
+<div class="wrap">© 2026 Emerson. Design de conteúdo para restaurantes e delivery.</div>
+</footer>
+
+<script>
+/* Preencha seu contato aqui. whatsapp com país e DDD, só números (ex.: 5586999999999). instagram sem o @. */
+const CONTATO = { whatsapp: "", instagram: "designbymesson" };
+
+(function () {
+  var wa = String(CONTATO.whatsapp || "").replace(/\D/g, "");
+  var ig = String(CONTATO.instagram || "").replace(/^@/, "").trim();
+  var box = document.getElementById("contact-actions");
+  var note = document.getElementById("contact-note");
+  var num = document.getElementById("contact-number");
+  var topBtn = document.getElementById("top-cta");
+  var heroBtn = document.getElementById("hero-cta");
+  var msg = encodeURIComponent("Oi, Emerson! Vi seu site e quero uma amostra de carrossel para o meu restaurante.");
+
+  function add(label, href, cls) {
+    var a = document.createElement("a");
+    a.className = "btn " + cls;
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = label;
+    box.appendChild(a);
+  }
+
+  if (wa) {
+    var link = "https://wa.me/" + wa + "?text=" + msg;
+    add("Chamar no WhatsApp", link, "primary");
+    [topBtn, heroBtn].forEach(function (b) { b.href = link; b.target = "_blank"; b.rel = "noopener"; });
+    num.textContent = "WhatsApp: +" + wa;
+    num.hidden = false;
+  }
+  if (ig) {
+    var igLink = "https://www.instagram.com/" + encodeURIComponent(ig) + "/";
+    add("Chamar no Instagram", igLink, wa ? "ghost" : "primary");
+    if (!wa) {
+      [topBtn, heroBtn].forEach(function (b) { b.href = igLink; b.target = "_blank"; b.rel = "noopener"; });
+    }
+    num.textContent = (wa ? num.textContent + "  ·  " : "") + "Instagram: @" + ig;
+    num.hidden = false;
+  }
+  if (!wa && !ig) note.hidden = false;
+
+  var deck = document.getElementById("deck");
+  function step(dir) {
+    var card = deck.querySelector(".card");
+    var w = card.getBoundingClientRect().width + 18;
+    deck.scrollBy({ left: dir * w, behavior: "smooth" });
+  }
+  document.getElementById("prev").addEventListener("click", function () { step(-1); });
+  document.getElementById("next").addEventListener("click", function () { step(1); });
+  deck.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  });
+
+  var cards = deck.querySelectorAll(".card");
+  var dotsBox = document.getElementById("dots");
+  var dots = [];
+  cards.forEach(function (c, i) {
+    var d = document.createElement("button");
+    d.type = "button";
+    d.className = "dot";
+    d.setAttribute("aria-label", "Ir para o slide " + (i + 1));
+    d.addEventListener("click", function () { deck.scrollTo({ left: c.offsetLeft - 4, behavior: "smooth" }); });
+    dotsBox.appendChild(d);
+    dots.push(d);
+  });
+  function sync() {
+    var w = cards[0].getBoundingClientRect().width + 18;
+    var i = Math.max(0, Math.min(cards.length - 1, Math.round(deck.scrollLeft / w)));
+    dots.forEach(function (d, k) { d.setAttribute("aria-current", k === i ? "true" : "false"); });
+  }
+  deck.addEventListener("scroll", sync, { passive: true });
+  sync();
+})();
+</script>
+</body>
+</html>
